@@ -1,0 +1,275 @@
+[
+    {
+        "mainimage": "/assets/fleet/cadillac-escalade.jpg",
+        "title": "Cadillac Escalade SUV",
+        "passengers": "7 Passengers",
+        "features": [
+            "Luxury Interior",
+            "Entertainment",
+            "Climate Control",
+            "Leather Seats"
+        ],
+        "category": "Luxury SUV",
+        "otherimage": [
+            "/assets/fleet/cadillac-escalade-1.jpg",
+            "/assets/fleet/cadillac-escalade-2.jpg",
+            "/assets/fleet/cadillac-escalade-3.jpg"
+        ],
+        "description": "The Cadillac Escalade SUV delivers unmatched luxury, comfort, and presence on the road. Known for its bold design and refined interior, the Escalade is perfect for airport transfers, corporate travel, weddings, and VIP events. Passengers enjoy plush leather seats, advanced climate control, top-tier entertainment, and a smooth, quiet ride. With space for up to seven passengers and ample luggage capacity, it provides both style and practicality. Whether you're attending an event or enjoying a night out, the Cadillac Escalade guarantees an impressive, high-end travel experience that stands out from the crowd.",
+        "metaTitle": "Cadillac Escalade SUV | Luxury SUV Service",
+        "metaKeywords": "Escalade SUV, luxury SUV service, Cadillac limo, VIP SUV",
+        "metaDescription": "Ride in style with our Cadillac Escalade SUV. Premium leather interior, entertainment system, climate control, and luxury comfort for 7 passengers.",
+        "slug": "cadillac-escalade-suv",
+        "canonicalTag": "https://yourdomain.com/fleet/cadillac-escalade-suv"
+    },
+    {
+        "mainimage": "/assets/fleet/lincoln-stretched-towncar.jpg",
+        "title": "Lincoln Stretched Towncar",
+        "passengers": "8 Passengers",
+        "features": [
+            "Luxury Interior",
+            "Entertainment",
+            "Climate Control",
+            "Leather Seats"
+        ],
+        "category": "Luxury Sedan",
+        "otherimage": [
+            "/assets/fleet/lincoln-towncar-1.jpg",
+            "/assets/fleet/lincoln-towncar-2.jpg",
+            "/assets/fleet/lincoln-towncar-3.jpg",
+            "/assets/fleet/lincoln-towncar-4.jpg"
+        ],
+        "description": "The Lincoln Stretched Towncar delivers classic luxury with a refined touch...",
+        "metaTitle": "Lincoln Stretched Towncar – Luxury Sedan Toronto",
+        "metaKeywords": "Lincoln Towncar, Luxury Sedan Toronto, Limo Service",
+        "metaDescription": "Experience the elegance of the Lincoln Stretched Towncar...",
+        "slug": "lincoln-stretched-towncar",
+        "canonicalTag": "https://yourwebsite.com/fleets/lincoln-stretched-towncar"
+    },
+    {
+        "mainimage": "/assets/fleet/lincoln-navigator-limo.jpg",
+        "title": "14 Passenger Lincoln Navigator Limo",
+        "passengers": "14 Passengers",
+        "features": [
+            "Spacious Interior",
+            "Bar Setup",
+            "LED Lighting",
+            "Entertainment"
+        ],
+        "category": "Luxury SUV Limo",
+        "otherimage": [
+            "/assets/fleet/navigator-limo-1.jpg",
+            "/assets/fleet/navigator-limo-2.jpg",
+            "/assets/fleet/navigator-limo-3.jpg",
+            "/assets/fleet/navigator-limo-4.jpg"
+        ],
+        "description": "The 14 Passenger Lincoln Navigator Limo is designed for celebrations, parties, and luxury travel. With a spacious interior, stunning LED lighting, premium bar setup, and modern entertainment, it creates an unforgettable party atmosphere. Ideal for weddings, proms, birthdays, and group events, this limousine delivers a smooth ride with premium comfort. The extended body offers plenty of room to relax, socialize, and enjoy the journey. Whether you're hosting a night out or making a grand entrance, the Lincoln Navigator Limo ensures a stylish, memorable, and luxurious transportation experience for all passengers.",
+        "metaTitle": "14 Passenger Lincoln Navigator Limo | SUV Limo Service",
+        "metaKeywords": "Lincoln Navigator limo, 14 passenger limo, SUV limo service, party limo",
+        "metaDescription": "Book the 14 Passenger Lincoln Navigator Limo for weddings, parties, and events. LED lighting, bar setup, spacious interior.",
+        "slug": "14-passenger-lincoln-navigator-limo",
+        "canonicalTag": "https://yourdomain.com/fleet/14-passenger-lincoln-navigator-limo"
+    },
+    {
+        "mainimage": "/assets/fleet/ford-excursion-limo.jpg",
+        "title": "14 Passenger Expedition",
+        "passengers": "14 Passengers",
+        "features": [
+            "Ample Legroom",
+            "Entertainment",
+            "Refreshment Center",
+            "LED Lighting"
+        ],
+        "category": "SUV Limo",
+        "otherimage": [
+            "/assets/fleet/excursion-1.jpg",
+            "/assets/fleet/excursion-2.jpg",
+            "/assets/fleet/excursion-3.jpg",
+            "/assets/fleet/excursion-4.jpg",
+            "/assets/fleet/excursion-5.jpg",
+            "/assets/fleet/excursion-6.jpg",
+            "/assets/fleet/excursion-8.jpg",
+            "/assets/fleet/excursion-9.jpg",
+            "/assets/fleet/excursion-10.jpg"
+        ],
+        "description": "The 14 Passenger Ford Excursion Limo combines rugged design with spacious luxury, making it ideal for parties, weddings, and group travel. With a roomy cabin, premium entertainment system, LED lighting, and refreshment center, it enhances every celebration. Its comfortable layout ensures passengers can relax and enjoy each moment, whether for a night out or a special event. The Excursion offers a smooth ride, reliability, and a standout presence on the road, providing an unforgettable experience for groups seeking comfort, style, and excitement in their limousine service.",
+        "metaTitle": "14 Passenger Ford Excursion Limo | SUV Limo Rental",
+        "metaKeywords": "Ford Excursion limo, 14 passenger limo, SUV limo rental",
+        "metaDescription": "Rent the 14 Passenger Ford Excursion Limo for weddings, proms, and parties. Spacious interior, entertainment system, and luxury features.",
+        "slug": "14-passenger-ford-excursion-limo",
+        "canonicalTag": "https://yourdomain.com/fleet/14-passenger-ford-excursion-limo"
+    },
+    {
+        "mainimage": "/assets/fleet/hummer-h2-limo.jpg",
+        "title": "20 Passenger Hummer Limo",
+        "passengers": "20 Passengers",
+        "features": [
+            "Bold Style",
+            "Party Lighting",
+            "Sound System",
+            "Bar Setup",
+            "Entertainment"
+        ],
+        "category": "Hummer Limo",
+        "otherimage": [
+      
+            "/assets/fleet/hummer-2.jpg",
+            "/assets/fleet/hummer-3.jpg",
+            "/assets/fleet/hummer-4.jpg",
+            "/assets/fleet/hummer-5.jpg",
+            "/assets/fleet/hummer-6.jpg",
+            "/assets/fleet/hummer-7.jpg",
+            "/assets/fleet/hummer-8.jpg",
+            "/assets/fleet/hummer-9.jpg"
+        ],
+        "description": "The 20 Passenger Hummer Limo is one of the most iconic and bold luxury vehicles on the road. Designed for parties, weddings, and VIP events, it features stunning lighting, a premium sound system, bar areas, and spacious seating for large groups. Its powerful exterior presence and stylish interior make it perfect for making a grand entrance. Whether you're celebrating a birthday, prom, or night out, the Hummer Limo ensures an energetic, exciting, and memorable experience for everyone on board.",
+        "metaTitle": "20 Passenger Hummer Limo | Hummer Stretch Limo",
+        "metaKeywords": "20 passenger hummer, hummer limo rental, stretch hummer",
+        "metaDescription": "Book the 20 Passenger Hummer Limo for weddings, parties, and nightlife. Bold exterior, party lighting, bar setup, and premium sound.",
+        "slug": "20-passenger-hummer-limo",
+        "canonicalTag": "https://yourdomain.com/fleet/20-passenger-hummer-limo"
+    },
+    {
+        "mainimage": "/assets/fleet/sprinter-van.jpg",
+        "title": "14 Passenger Sprinter Van",
+        "passengers": "14 Passengers",
+        "features": [
+            "Spacious Cabin",
+            "Comfort Seats",
+            "Storage Space",
+            "Smooth Ride",
+            "Entertainment"
+        ],
+        "category": "Luxury Van",
+        "otherimage": [
+            "/assets/fleet/sprinter-standard-1.jpg",
+            "/assets/fleet/sprinter-standard-2.jpg",
+            "/assets/fleet/sprinter-standard-3.jpg",
+            "/assets/fleet/sprinter-standard-4.jpg",
+            "/assets/fleet/sprinter-standard-5.jpg"
+        ],
+        "description": "The 15 Passenger Sprinter Van is the perfect choice for group transportation, airport transfers, tours, and family travel. Its spacious cabin and comfortable seating make long rides relaxing and enjoyable. Ample storage space ensures luggage is handled easily, while the smooth suspension provides a pleasant travel experience. Designed for convenience and reliability, this Sprinter is ideal for medium-size groups who want comfort and practicality. Whether for corporate outings, events, or everyday travel, the Sprinter Van delivers dependable and comfortable transportation suited to any occasion.",
+        "metaTitle": "15 Passenger Sprinter Van | Group Transportation",
+        "metaKeywords": "15 passenger van, sprinter rental, group transportation",
+        "metaDescription": "Comfortable and spacious 15 Passenger Sprinter Van for airport transfers, group trips, and tours. Smooth ride and large cabin.",
+        "slug": "15-passenger-sprinter-van",
+        "canonicalTag": "https://yourdomain.com/fleet/15-passenger-sprinter-van"
+    },
+    {
+        "mainimage": "/assets/fleet/party-bus-20.jpg",
+        "title": "20 Passenger Party Bus",
+        "passengers": "20 Passengers",
+        "features": [
+            "Dance Floor",
+            "LED Lighting",
+            "Premium Sound",
+            "Bar Setup",
+            "Entertainment"
+        ],
+        "category": "Party Bus",
+        "otherimage": [
+            "/assets/fleet/partybus20-1.jpg",
+            "/assets/fleet/partybus20-2.jpg",
+            "/assets/fleet/partybus20-3.jpg",
+            "/assets/fleet/partybus20-4.jpg",
+            "/assets/fleet/partybus20-5.jpg",
+            "/assets/fleet/partybus20-6.jpg",
+            "/assets/fleet/partybus20-7.jpg",
+            "/assets/fleet/partybus20-8.jpg",
+            "/assets/fleet/partybus20-9.jpg",
+            "/assets/fleet/partybus20-10.jpg"
+        ],
+        "description": "The 20 Passenger Party Bus is built for celebrations, nightlife events, birthdays, and group parties. Featuring a spacious dance floor, powerful sound system, dazzling LED lighting, and a built-in bar setup, it provides an unforgettable party atmosphere on wheels. The seating is comfortable and stylish, allowing passengers to socialize, dance, and enjoy every moment. Perfect for bachelor and bachelorette parties, weddings, club nights, and special events, the Party Bus delivers a safe, fun, and exciting experience that keeps your group entertained throughout your journey.",
+        "metaTitle": "20 Passenger Party Bus | Party Limo Bus Rental",
+        "metaKeywords": "20 passenger party bus, party bus rental, limo bus",
+        "metaDescription": "Celebrate in style with our 20 Passenger Party Bus. Dance floor, LED lighting, bar setup, and premium sound for the perfect party ride.",
+        "slug": "20-passenger-party-bus",
+        "canonicalTag": "https://yourdomain.com/fleet/20-passenger-party-bus"
+    },
+    {
+        "mainimage": "/assets/fleet/mercedes-sprinter.jpg",
+        "title": "15 Passenger Mercedes Sprinter Van",
+        "passengers": "15 Passengers",
+        "features": [
+            "Executive Seating",
+            "LED Lighting",
+            "Work Tables",
+            "Climate Control",
+            "Entertainment"
+        ],
+        "category": "Luxury Van",
+        "otherimage": [
+            "/assets/fleet/sprinter-1.jpg",
+            "/assets/fleet/sprinter-2.jpg",
+            "/assets/fleet/sprinter-3.jpg",
+            "/assets/fleet/sprinter-4.jpg",
+            "/assets/fleet/sprinter-5.jpg",
+            "/assets/fleet/sprinter-6.jpg",
+            "/assets/fleet/sprinter-7.jpg",
+            "/assets/fleet/sprinter-8.jpg",
+            "/assets/fleet/sprinter-9.jpg",
+            "/assets/fleet/sprinter-10.jpg"
+        ],
+        "description": "The 15 Passenger Mercedes Sprinter Van offers first-class comfort and spacious design, making it ideal for corporate groups, family trips, airport travel, and private tours. Featuring executive seating, WiFi, climate control, and convenient workspace options, the Sprinter ensures a smooth and productive journey. Its tall roof and wide cabin allow passengers to move comfortably while enjoying modern amenities. Whether used for business or leisure, this luxury van delivers reliable performance, elegant styling, and generous space, providing an exceptional travel experience for medium-sized groups seeking comfort and convenience.",
+        "metaTitle": "15 Passenger Mercedes Sprinter | Luxury Van Service",
+        "metaKeywords": "Mercedes Sprinter, 15 passenger van, luxury van rental, sprinter service",
+        "metaDescription": "Travel in comfort with our 15 Passenger Mercedes Sprinter Van. Executive seating, WiFi, climate control, and premium travel features.",
+        "slug": "15-passenger-mercedes-sprinter",
+        "canonicalTag": "https://yourdomain.com/fleet/15-passenger-mercedes-sprinter"
+    },
+    {
+        "mainimage": "/assets/fleet/party-bus-30.jpg",
+        "title": "27/30 Passenger Party Bus",
+        "passengers": "27/30 Passengers",
+        "features": [
+            "Spacious Interior",
+            "Multiple Zones",
+            "Advanced Sound",
+            "Lighting Effects",
+            "Entertainment",
+            "Washroom"
+        ],
+        "category": "Party Bus",
+        "otherimage": [
+            "/assets/fleet/partybus30-1.jpg",
+            "/assets/fleet/partybus30-2.jpg",
+            "/assets/fleet/partybus30-3.jpg"
+        ],
+        "description": "The 30 Passenger Party Bus offers an incredible amount of space, making it ideal for big celebrations, wedding groups, corporate outings, and nightlife events. With multiple lounge areas, premium lighting effects, advanced sound systems, and a large party-friendly cabin, this bus creates a dynamic experience from start to finish. Passengers enjoy comfort, entertainment, and plenty of room to dance and socialize. Whether for birthdays, proms, bachelor parties, or large events, the 30 Passenger Party Bus guarantees unforgettable memories and a lively atmosphere.",
+        "metaTitle": "30 Passenger Party Bus | Large Party Bus Rental",
+        "metaKeywords": "30 passenger party bus, large party bus rental, limo bus",
+        "metaDescription": "Ride in style with our 30 Passenger Party Bus. Spacious interior, lighting effects, multiple lounge areas, and advanced sound.",
+        "slug": "30-passenger-party-bus",
+        "canonicalTag": "https://yourdomain.com/fleet/30-passenger-party-bus"
+    },
+    {
+        "mainimage": "/assets/fleet/party-bus-40.jpg",
+        "title": "45/50 Passenger Party Bus",
+        "passengers": "45/50 Passengers",
+        "features": [
+            "Largest Capacity",
+            "Full Bar",
+            "Dance Floor",
+            "VIP Sections",
+            "Entertainment",
+            "Washroom"
+        ],
+        "category": "Party Bus",
+        "otherimage": [
+            "/assets/fleet/partybus40-1.jpg",
+            "/assets/fleet/partybus40-2.jpg",
+            "/assets/fleet/partybus40-3.jpg",
+            "/assets/fleet/partybus40-4.jpg",
+            "/assets/fleet/partybus40-5.jpg",
+            "/assets/fleet/partybus40-6.jpg",
+            "/assets/fleet/partybus40-7.jpg",
+            "/assets/fleet/partybus40-8.jpg"
+        ],
+        "description": "The 40 Passenger Party Bus is the ultimate choice for large groups seeking a premium entertainment-filled ride. Featuring a full bar, large dance floor, VIP seating areas, premium sound, and impressive lighting, it transforms travel into a full party experience. Ideal for weddings, concerts, corporate events, nightlife trips, and celebrations, this massive party bus offers unmatched capacity and luxury. With plenty of room to move, dance, and enjoy the night, it ensures every event becomes memorable and exciting for all passengers.",
+        "metaTitle": "40 Passenger Party Bus | Mega Party Bus Rental",
+        "metaKeywords": "40 passenger party bus, mega party bus, large limo bus",
+        "metaDescription": "Experience the biggest luxury ride with our 40 Passenger Party Bus. Full bar, VIP sections, dance floor, and spacious party interior.",
+        "slug": "40-passenger-party-bus",
+        "canonicalTag": "https://yourdomain.com/fleet/40-passenger-party-bus"
+    }
+]
